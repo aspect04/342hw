@@ -1,0 +1,23 @@
+echo "Test X: catalan_input -> output"
+echo "TEST 1: 10 -> 16796"
+./main 10
+echo "TEST 2: 100 -> Number Too Big, Pass Smaller Number In"
+./main 100
+echo "TEST 3: -1 -> Negative Number, Pass Positive Number In"
+./main -1
+echo "TEST 4: 0 -> 1"
+./main 0
+echo "TEST 5: 60 -> Number Too Big, Pass Smaller Number In"
+./main 60
+echo "TEST 6: 20-> 6,564,120,420"
+./main 20
+echo "TEST 7: 19-> 1,767,263,190"
+./main 19
+echo "TEST 8: 1 -> 1"
+./main 1
+echo "TEST 9: 11 -> 58789"
+./main 11
+echo "TEST 10: 5 -> 42"
+./main 5
+echo "TEST 11: -100 -> Negative Number, Pass Positive Number In"
+./main -100

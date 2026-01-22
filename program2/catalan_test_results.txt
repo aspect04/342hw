@@ -1,0 +1,23 @@
+Test X: catalan_input -> output
+TEST 1: 10 -> 16796
+16796
+TEST 2: 100 -> Number Too Big, Pass Smaller Number In
+Number Too Big, Pass Smaller Number In
+TEST 3: -1 -> Negative Number, Pass Positive Number In
+Negative Number, Pass Positive Number In
+TEST 4: 0 -> 1
+1
+TEST 5: 60 -> Number Too Big, Pass Smaller Number In
+Number Too Big, Pass Smaller Number In
+TEST 6: 20-> 6,564,120,420
+6564120420
+TEST 7: 19-> 1,767,263,190
+1767263190
+TEST 8: 1 -> 1
+1
+TEST 9: 11 -> 58789
+58786
+TEST 10: 5 -> 42
+42
+TEST 11: -100 -> Negative Number, Pass Positive Number In
+Negative Number, Pass Positive Number In
